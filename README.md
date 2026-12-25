@@ -6,6 +6,10 @@ Find a line in an hour of footage, listen to the take and turn it into a caption
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![YouTube Shorts sample with a vertical preview, title clips and a multitrack timeline](https://github.com/user-attachments/assets/08d91e1d-a77f-4656-bc3d-165e394bbf62)
+
+*YouTube Shorts sample with a vertical preview, title clips and a multitrack timeline.*
+
 ## Cut a highlight from an interview
 
 1. Import the recording and place it on the timeline. Open **Tools → Transcript**.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Select the answer, review the proposed ranges and keep the selected sections. Check that the opening word and final breath sound natural.
 4. Adjust caption breaks, set the frame for the destination and export the highlight.
 
-## Tools and features
+## Online video editing tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Transcript edits use cue boundaries. A gap between captions may contain music or audience reaction, so listen before removing it.
+
+## What you can make
+
+Cut a 9:16 clip for Shorts or Reels. Reuse the same interview as a widescreen edit by changing the canvas and checking each shot’s framing. Export captions separately when your publishing platform accepts subtitle uploads.
+
+## Common questions
+
+### Can I edit a video from its transcript?
+
+Yes. Load timed subtitles or generate captions, search for the spoken line and preview the matching cue. Review the selected time range before cutting.
+
+### Which format should I choose for video export?
+
+MP4 is a common delivery format. Try WebM when your destination accepts it. Export a short range first to check the device’s encoder, audio sync and caption size.
 
 ---
 
