@@ -4,7 +4,7 @@
 
 Find a line in an hour of footage, listen to the take and turn it into a captioned clip. The online video editor connects transcript cues to the timeline so you can cut by dialogue and fine-tune the result by hand.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Video Editor for free in your browser.
 
 ![YouTube Shorts sample with a vertical preview, title clips and a multitrack timeline](https://github.com/user-attachments/assets/08d91e1d-a77f-4656-bc3d-165e394bbf62)
 
